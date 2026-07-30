@@ -1,0 +1,14 @@
+{
+  "step-3.7-flash": {
+    "target": "https://api.stepfun.com/step_plan/v1/chat/completions",
+    "api_key": ""
+  },
+  "qwen3.7-plus": {
+    "target": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "api_key": ""
+  },
+  "agnes-2.0-flash": {
+    "target": "https://apihub.agnes-ai.com/v1/chat/completions",
+    "api_key": ""
+  }
+}

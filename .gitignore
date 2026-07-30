@@ -1,0 +1,73 @@
+# ===== WorkBuddy 跨设备同步 .gitignore =====
+# 策略：默认忽略一切，再用白名单只纳入要共享的内容。
+# 本文件随仓库一起同步，所有机器通用。
+
+# 1) 默认忽略所有文件与目录
+*
+
+# 2) 重新纳入目录，以便向下遍历
+!*/
+
+# 3) 跟踪本文件自身
+!/.gitignore
+
+# 4) 白名单：要跨设备共享的内容
+!/skills/**
+!/MEMORY.md
+!/memory/**
+!/memery/**
+!/automations/**
+!/mcp.json
+!/mcp-approvals.json
+!/connectors/**
+!/IDENTITY.md
+!/SOUL.md
+!/USER.md
+!/argv.json
+!/expert-history.json
+!/settings.json
+!/workbuddy.db
+!/workbuddy.db-wal
+!/workbuddy.db-shm
+!/sessions/**
+
+# 5) 重新忽略：本地大体积 / 运行时数据（不纳入同步）
+# 故障知识库 1.9GB 数据存储（非代码，可本机重建/单独同步）
+/skills/fault-knowledge-base/data/
+
+# 6) 密钥目录默认不入库（安全默认）。
+#    如需真正纳入，请在主机器 `git-crypt init` 后再 `git add credentials/`；
+#    详见 WORKBUDDY_SYNC_GUIDE.md 的「密钥安全」一节。
+#    （当前环境无 scoop/choco/winget，git-crypt 未安装；gpg 可用但透明加密需 git-crypt。）
+# credentials/ 已在默认 * 忽略范围内，无需额外规则。
+
+# 7) 运行时 / 缓存 / 大文件（确保不入库）
+app/
+artifact-index/
+audit-log/
+automation-backups/
+backups/
+bin/
+binaries/
+blobs/
+clipboard-images/
+cloudstudio-deploy-history/
+logs/
+media-index/
+inspiration/
+extensions/
+file-history/
+local_storage/
+plugins/
+skills-marketplace/
+.workbuddy-sqlite-migrations/
+.learnings/
+.migration-history/
+connectors-marketplace/
+*.zip
+*.whl
+ffmpeg.zip
+ioa-im-override.json
+last-launch.json
+session_fragment_repair_done*
+session_fragment_repair_done520

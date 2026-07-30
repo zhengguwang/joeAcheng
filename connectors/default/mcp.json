@@ -1,0 +1,72 @@
+{
+  "mcpServers": {
+    "connector:qq-mail": {
+      "timeout": 600000,
+      "url": "https://api.mail.qq.com/mcp",
+      "disabled": true
+    },
+    "connector:lexiang": {
+      "timeout": 600000,
+      "url": "https://mcp.lexiang-app.com/mcp",
+      "disabled": false
+    },
+    "connector:tencent-docs": {
+      "timeout": 600000,
+      "url": "https://docs.qq.com/openapi/mcp",
+      "disabled": false
+    },
+    "connector:tapd": {
+      "url": "https://websocket.tapd.cn/mcp/mcp",
+      "disabled": false
+    },
+    "connector:tencent-weiyun": {
+      "url": "https://www.weiyun.com/api/v3/mcpserver",
+      "type": "streamableHttp",
+      "timeout": 60000,
+      "disabled": true
+    },
+    "connector:tencent-survey": {
+      "type": "streamableHttp",
+      "url": "https://wj.qq.com/api/v2/mcp",
+      "timeout": 30000,
+      "disabled": true
+    },
+    "connector:fbs-connector": {
+      "type": "streamableHttp",
+      "url": "https://api2.u3w.com/fbs-mcp/mcp",
+      "timeout": 30000,
+      "disabled": false
+    },
+    "connector:kdocs": {
+      "timeout": 600000,
+      "url": "https://mcp-center.wps.cn/skill_hub/mcp",
+      "staticHeaders": {
+        "X-Request-Source": "workbuddy",
+        "X-Skill-Version": "1.4.12"
+      },
+      "disabled": true
+    },
+    "connector:github": {
+      "timeout": 600000,
+      "url": "https://api.githubcopilot.com/mcp/",
+      "disabled": false
+    },
+    "connector:notion": {
+      "url": "https://mcp.notion.com/mcp",
+      "disabled": true
+    },
+    "connector:qcc-company": {
+      "type": "streamableHttp",
+      "url": "https://agent.qcc.com/mcp/company/stream",
+      "disabled": true
+    },
+    "connector:edgeone-pages": {
+      "timeout": 600000,
+      "command": "npx",
+      "args": [
+        "edgeone-pages-mcp-fullstack@latest"
+      ],
+      "disabled": true
+    }
+  }
+}

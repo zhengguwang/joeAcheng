@@ -1,0 +1,11 @@
+{
+  "name": "Web Access（浏览器自动化）",
+  "slug": "web-access",
+  "version": "2.5.3",
+  "installedAt": 1779410696539,
+  "source": "marketplace",
+  "iconSource": "web-access",
+  "preinstalledTemplate": true,
+  "skillId": "skill_2053083109158420480",
+  "skillName": "web-access"
+}

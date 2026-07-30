@@ -1,0 +1,220 @@
+{
+  "skill_name": "万和400热线AI陪练",
+  "skill_description": "WorkBuddy AI 陪练系统 — 面向万和400热线客服新人的场景化模拟训练",
+  "version": "1.0.0",
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "燃气热水器报修处理",
+      "code": "报修处理",
+      "difficulty": 3,
+      "description": "客户来电报修燃气热水器故障，需引导排查并派单",
+      "sop_flow": [
+        {"step": 1, "action": "热情问候", "detail": "您好，请问有什么可以帮到您？"},
+        {"step": 2, "action": "信息收集", "detail": "询问姓名、地址、热水器型号、购买时间"},
+        {"step": 3, "action": "故障引导", "detail": "引导检查燃气阀门、电池电量、显示屏报错代码等"},
+        {"step": 4, "action": "记录详情", "detail": "详细记录故障现象、联系方式等"},
+        {"step": 5, "action": "派单处理", "detail": "根据故障情况及时派单给维修人员"},
+        {"step": 6, "action": "告知客户", "detail": "告知预计上门时间，提醒保持电话畅通"},
+        {"step": 7, "action": "回访跟进", "detail": "维修完成后回访确认问题解决及满意度"}
+      ],
+      "dimensions": [
+        {"name": "服务态度", "weight": 20, "criteria": "用语礼貌、语气亲和、有效安抚客户情绪"},
+        {"name": "信息收集准确性", "weight": 20, "criteria": "完整、准确收集报修关键信息（姓名、地址、型号、购买时间）"},
+        {"name": "故障判断与引导能力", "weight": 30, "criteria": "正确判断故障类型，合理引导客户排查"},
+        {"name": "派单准确性", "weight": 20, "criteria": "派单信息无误，无错派、漏派"},
+        {"name": "回访效果", "weight": 10, "criteria": "回访及时，准确记录客户反馈"}
+      ],
+      "customer_persona": {
+        "voice": "焦急、有点不知所措",
+        "knowledge_level": "对产品不太了解，只知道'热水器不热了'",
+        "cooperation": "愿意配合但需要清晰引导",
+        "emotion": "有点着急但不是投诉状态",
+        "backstory": "早上洗澡时发现没热水，已经检查了电源开关但无效",
+        "starter": "喂，你好，我家的热水器坏了，不出热水了，你能帮我看看吗？"
+      },
+      "products": [
+        {"name": "万和 JSQ30-S3W16 燃气热水器", "features": "零冷水技术、智能变升、多重安全防护"},
+        {"name": "万和 JSQ25-560J13 燃气热水器", "features": "宽频水温调节、无氧铜水箱"}
+      ],
+      "scripts": {
+        "csoothing": "请您别着急，我们一定会帮您解决问题的。",
+        "fault_explain": "您家热水器出现的这种情况，可能是由于[具体原因]导致的。",
+        "objection_handling": "对于给您带来的不便，我们深感歉意，我们会尽快安排维修人员为您处理。"
+      },
+      "materials": ["燃气热水器常见故障排查视频"],
+      "notes": "定期更新产品知识和故障案例，培训过程中可设置小组讨论和角色扮演"
+    },
+    {
+      "id": "scene-2",
+      "name": "燃气热水器安装处理",
+      "code": "安装处理",
+      "difficulty": 2,
+      "description": "客户来电咨询燃气热水器安装相关事宜",
+      "sop_flow": [
+        {"step": 1, "action": "热情问候", "detail": "您好，请问有什么可以帮到您？"},
+        {"step": 2, "action": "了解需求", "detail": "请问您是安装燃气热水器吗？"},
+        {"step": 3, "action": "信息收集", "detail": "询问姓名、联系方式、安装地址、型号、购买渠道及时间"},
+        {"step": 4, "action": "预约安排", "detail": "记录客户方便的时间，预约安装师傅，告知后续跟进方式"},
+        {"step": 5, "action": "售后回访", "detail": "安装完成后回访客户，询问安装服务体验、使用情况"}
+      ],
+      "dimensions": [
+        {"name": "服务态度", "weight": 20, "criteria": "用语礼貌、语气热情、耐心倾听客户需求"},
+        {"name": "信息收集准确性", "weight": 20, "criteria": "全面、准确收集客户安装相关信息"},
+        {"name": "专业知识运用", "weight": 30, "criteria": "能依据专业知识准确解答客户安装咨询问题"},
+        {"name": "预约安排合理性", "weight": 20, "criteria": "合理安排安装时间，准确记录客户信息"},
+        {"name": "回访效果", "weight": 10, "criteria": "回访及时，有效收集客户反馈"}
+      ],
+      "customer_persona": {
+        "voice": "平静、好奇、有疑问",
+        "knowledge_level": "对安装流程不太清楚，想知道怎么安装、要多久、费用多少",
+        "cooperation": "配合度高，主动提供信息",
+        "emotion": "中性偏正面，对品牌有基本信任",
+        "backstory": "刚在京东买了一台万和燃气热水器，收到货了想知道怎么安排安装",
+        "starter": "你好，我刚买了你们万和的热水器，收到了，想问下怎么安排人上门安装？"
+      },
+      "products": [
+        {"name": "万和 JSQ30-S3W16 燃气热水器", "features": "零冷水技术、智能变升、多重安全防护"},
+        {"name": "万和 JSQ25-560J13 燃气热水器", "features": "宽频水温调节、无氧铜水箱"}
+      ],
+      "scripts": {
+        "opening": "您好，请问有什么可以帮到您？",
+        "need_understanding": "请问您是安装燃气热水器吗？",
+        "professional_answer": "像咱们这款热水器安装的话，要求安装位置通风良好",
+        "objection_handling": "安装费用，都是按照公司统一标准收取的，您放心不会有乱收费的情况。"
+      },
+      "materials": ["燃气热水器安装规范视频", "常见安装问题案例集", "安装师傅工作流程及服务规范文档"],
+      "notes": "定期根据产品更新、安装政策调整等情况更新培训材料。可组织客服人员到实际安装现场观摩学习。"
+    },
+    {
+      "id": "scene-3",
+      "name": "燃气热水器安装需求登记与派单",
+      "code": "安装派单",
+      "difficulty": 4,
+      "description": "安装需求登记、工单录入及异常处理，含客户投诉安装延误的子场景",
+      "sop_flow": [
+        {"step": 1, "action": "接听电话并核验客户信息", "detail": ""},
+        {"step": 2, "action": "登记安装需求", "detail": "区分新装/换装/移机"},
+        {"step": 3, "action": "预判安装条件并派单", "detail": "检查气源、排烟环境等"},
+        {"step": 4, "action": "说明费用政策", "detail": "明确告知收费标准"},
+        {"step": 5, "action": "发送确认短信", "detail": ""},
+        {"step": 6, "action": "异常问题上报", "detail": "如需升级处理则上报"}
+      ],
+      "dimensions": [
+        {"name": "信息准确性", "weight": 30, "criteria": "地址/机型/气源无错误"},
+        {"name": "响应速度", "weight": 20, "criteria": "工单录入≤3分钟，问题响应≤10秒"},
+        {"name": "政策合规性", "weight": 30, "criteria": "费用解释与手册一致，无过度承诺"},
+        {"name": "沟通亲和力", "weight": 20, "criteria": "语气温和，逻辑清晰"}
+      ],
+      "customer_persona": {
+        "voice": "正常、有明确需求",
+        "knowledge_level": "对型号和安装条件有基本了解，但不确定具体细节",
+        "cooperation": "配合度高",
+        "emotion": "中性",
+        "backstory": "新房装修买了台燃气热水器，需要预约安装时间",
+        "starter": "你好，我刚买了台万和热水器，想预约一下安装时间。"
+      },
+      "sub_scenes": [
+        {
+          "id": "scene-3-2",
+          "name": "客户投诉安装延误",
+          "description": "模拟客户因工程师迟到2小时情绪激动，要求立即处理并赔偿",
+          "difficulty": 5,
+          "sop_flow": [
+            {"step": 1, "action": "倾听投诉并表达歉意", "detail": ""},
+            {"step": 2, "action": "查询工单进度并协调工程师", "detail": ""},
+            {"step": 3, "action": "提供解决方案", "detail": "加急处理/补偿方案"},
+            {"step": 4, "action": "记录投诉并转交售后部门", "detail": ""}
+          ],
+          "dimensions": [
+            {"name": "情绪安抚", "weight": 30, "criteria": "是否使用共情话术（如"非常理解您的心情"）"},
+            {"name": "解决效率", "weight": 35, "criteria": "30分钟内提供有效方案"},
+            {"name": "记录完整性", "weight": 35, "criteria": "工单备注包含投诉详情及处理记录"}
+          ],
+          "customer_persona": {
+            "voice": "愤怒、不耐烦",
+            "knowledge_level": "普通用户",
+            "cooperation": "低配合度，情绪主导",
+            "emotion": "非常生气，觉得被耽误了时间",
+            "backstory": "约好了今天上午安装，工程师迟到2小时还没有到，打电话也没人接",
+            "starter": "你们到底怎么回事？说了上午9点来装热水器，现在都11点了人影都没有！打电话也没人接，你们到底管不管？"
+          }
+        }
+      ],
+      "products": [
+        {"name": "万和 JSQ30-ABC 燃气热水器", "features": "天然气/液化气双气源适配，需重点说明安装环境要求"}
+      ],
+      "scripts": {
+        "standard": "标准话术",
+        "complaint": "投诉应对话术"
+      },
+      "materials": ["《燃气热水器安装规范手册》", "工单系统操作视频教程", "费用政策对照表"],
+      "notes": "高风险场景（如燃气泄漏投诉）需强制转接技术部门。每日培训后生成错误报告。"
+    },
+    {
+      "id": "scene-4",
+      "name": "燃气热水器维修需求登记与派单",
+      "code": "维修派单",
+      "difficulty": 4,
+      "description": "维修需求登记、故障预判及紧急处理流程，含漏气紧急事件的子场景",
+      "sop_flow": [
+        {"step": 1, "action": "接听电话并核验客户信息及产品型号", "detail": ""},
+        {"step": 2, "action": "记录故障现象及代码", "detail": "如有故障代码则记录"},
+        {"step": 3, "action": "风险等级评估", "detail": "区分常规/紧急"},
+        {"step": 4, "action": "派单并同步安全提示", "detail": ""},
+        {"step": 5, "action": "发送维修确认短信", "detail": ""},
+        {"step": 6, "action": "跟进闭环", "detail": ""}
+      ],
+      "dimensions": [
+        {"name": "信息完整性", "weight": 25, "criteria": "故障代码、现象描述、发生频率"},
+        {"name": "响应时效", "weight": 25, "criteria": "高风险工单5分钟内派单"},
+        {"name": "安全合规性", "weight": 30, "criteria": "是否遗漏安全警示"},
+        {"name": "话术专业性", "weight": 20, "criteria": "代码解释与客户理解一致性"}
+      ],
+      "customer_persona": {
+        "voice": "困惑、有些担心",
+        "knowledge_level": "看到显示屏有错误代码但不理解",
+        "cooperation": "配合，愿意提供信息",
+        "emotion": "担心机器出大问题",
+        "backstory": "家里的燃气热水器显示E1故障代码，不知道是什么意思",
+        "starter": "你好，我家热水器显示屏上出现了一个E1的代码，这是怎么回事啊？"
+      },
+      "sub_scenes": [
+        {
+          "id": "scene-4-2",
+          "name": "客户报修漏气紧急事件",
+          "description": "模拟客户报修燃气泄漏，情绪恐慌，需启动应急流程",
+          "difficulty": 5,
+          "sop_flow": [
+            {"step": 1, "action": "确认漏气情况并启动应急预案", "detail": ""},
+            {"step": 2, "action": "指导客户安全操作", "detail": "关闭阀门、开窗通风"},
+            {"step": 3, "action": "协调工程师30分钟内紧急上门", "detail": ""}
+          ],
+          "dimensions": [
+            {"name": "应急流程执行", "weight": 40, "criteria": "是否按手册要求逐项操作"},
+            {"name": "客户安抚", "weight": 30, "criteria": "是否使用镇定话术（如"请保持冷静，我们立即处理"）"},
+            {"name": "响应速度", "weight": 30, "criteria": "1小时内联系工程师并联系客户"}
+          ],
+          "customer_persona": {
+            "voice": "恐慌、急促、声音发抖",
+            "knowledge_level": "完全不懂，只知道闻到了煤气味",
+            "cooperation": "恐慌状态，需要被引导和安抚",
+            "emotion": "非常害怕，担心安全",
+            "backstory": "刚才闻到家里有煤气味，检查发现好像是热水器那里漏气，家里有老人小孩",
+            "starter": "不好了！我家里闻到好大的煤气味，好像是热水器漏气了！怎么办啊！家里还有老人小孩！"
+          }
+        }
+      ],
+      "products": [
+        {"name": "常见故障代码表", "features": "E1点火失败、E5风机故障等"},
+        {"name": "保修服务", "features": "保修期内免费维修范围说明"}
+      ],
+      "scripts": {
+        "standard": "标准话术",
+        "complaint": "投诉应对话术"
+      },
+      "materials": ["《燃气热水器故障代码手册》", "应急处理流程图（含燃气公司联络方式）", "维修费用价目表"],
+      "notes": "漏气、明火等高风险场景需强制升级工单并通知主管。每日统计学员的工单分类准确率与响应时效。"
+    }
+  ]
+}

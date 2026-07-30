@@ -1,0 +1,22 @@
+{
+  "enabled": [],
+  "headerOverridesBearerStripped": true,
+  "staleManagedAuthHeadersPurged": true,
+  "accountIdentityKey": "d3c122d2-ff08-409b-a827-65c51c023894||enterprise",
+  "everConnected": [],
+  "userDisabled": {},
+  "disabledToolsOverrides": {},
+  "mcpSecurityMigrated": true,
+  "cSideAutoBoundDefaultDisabledMigrated": true,
+  "version": 3,
+  "encryption": {
+    "scheme": "aes-256-gcm",
+    "kdf": "hkdf-sha256",
+    "salt": "xAAsrn9Xtm8WPXtKJdLt2Q==",
+    "userIdCheck": "HfEFiSHLlAujhBja2kImSA==",
+    "keyCheck": "fhI8jCKbxKlpQCQ2ORscgw==",
+    "createdAt": 1783325143529
+  },
+  "headerOverrides": {},
+  "envOverrides": {}
+}

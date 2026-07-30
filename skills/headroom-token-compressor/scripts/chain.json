@@ -1,0 +1,41 @@
+{
+  "profiles": {
+    "default": {
+      "description": "默认均衡配置：Step 优先，降级到 Qwen，最后兜底 Agnes",
+      "strategy": "priority",
+      "models": [
+        { "id": "step-3.7-flash", "priority": 1, "rpm": 60, "rpd": 1000, "tpm": 200000, "tpd": 5000000 },
+        { "id": "qwen3.7-plus", "priority": 2, "rpm": 60, "rpd": 1000, "tpm": 200000, "tpd": 5000000 },
+        { "id": "agnes-2.0-flash", "priority": 3, "rpm": 120, "rpd": 3000, "tpm": 500000, "tpd": 10000000 }
+      ]
+    },
+    "fast": {
+      "description": "速度优先：Agnes 最快排第一",
+      "strategy": "priority",
+      "models": [
+        { "id": "agnes-2.0-flash", "priority": 1, "rpm": 120, "rpd": 3000, "tpm": 500000, "tpd": 10000000 },
+        { "id": "step-3.7-flash", "priority": 2, "rpm": 60, "rpd": 1000, "tpm": 200000, "tpd": 5000000 },
+        { "id": "qwen3.7-plus", "priority": 3, "rpm": 60, "rpd": 1000, "tpm": 200000, "tpd": 5000000 }
+      ]
+    },
+    "smart": {
+      "description": "智能优先：Qwen 推理强排第一",
+      "strategy": "priority",
+      "models": [
+        { "id": "qwen3.7-plus", "priority": 1, "rpm": 60, "rpd": 1000, "tpm": 200000, "tpd": 5000000 },
+        { "id": "step-3.7-flash", "priority": 2, "rpm": 60, "rpd": 1000, "tpm": 200000, "tpd": 5000000 },
+        { "id": "agnes-2.0-flash", "priority": 3, "rpm": 120, "rpd": 3000, "tpm": 500000, "tpd": 10000000 }
+      ]
+    }
+  },
+
+  "sticky_session_ttl_ms": 1800000,
+
+  "cooldown_durations_ms": [120000, 600000, 3600000, 86400000],
+
+  "health_check_interval_ms": 300000,
+  "consecutive_failures_to_disable": 3,
+
+  "rate_limit_persistence": false,
+  "rate_limit_db_path": ""
+}

@@ -1,0 +1,10 @@
+# 认知中枢结构化知识库
+# 格式: JSONL，每行一个知识条目
+# 由 /认知 命令自动写入
+{"key": "boss_role", "category": "user_profile", "content": "Boss 是万和 CSS 售后产品负责人，同时管理 WorkBuddy 生态", "timestamp": "2026-07-23", "source": "长期记忆"}
+{"key": "css_system", "category": "project_knowledge", "content": "CSS 售后系统管理服务工单全生命周期（34 状态流转）、配件管理、结算审单、三包退货", "timestamp": "2026-07-23", "source": "长期记忆"}
+{"key": "ai_agent_book", "category": "project_knowledge", "content": "ai-agent-book 由李博杰编写（Apache 2.0），核心公式 Agent=LLM+上下文+工具，10章+88实验，已应用于改造 evolution-core/fault-knowledge-base/cognitive-core/skill-auditor", "timestamp": "2026-07-23", "source": "上周评估"}
+{"key": "repair_preplan", "category": "project_knowledge", "content": "维修预案系统使用 Qwen-VL-Plus 实现低成本 POC，当前关键词匹配准确率 42.6%，已通过 GraphRAG + Contextual Retrieval 升级方案", "timestamp": "2026-07-23", "source": "长期记忆"}
+{"key": "skill_rule", "category": "project_rule", "content": "写 HTML 前必须加载 impeccable skill，即使是迭代修改也不可跳过", "timestamp": "2026-07-23", "source": "用户级 MEMORY.md"}
+{"key": "3stage_ai", "category": "project_knowledge", "content": "AI转型三阶段路径：CLI-fication→Skill-fication→Agent-fication，MCP 工具链、DeerFlow/PageAgent 架构是当前关注点", "timestamp": "2026-07-23", "source": "长期记忆"}
+{"key": "obsidian_vault", "category": "project_knowledge", "content": "知识管理以 Obsidian Vault（小澄协作/记录）为主，76 个售后 Skills 以 md 格式备份至此", "timestamp": "2026-07-23", "source": "长期记忆"}

@@ -1,0 +1,41 @@
+{
+    "enabledPlugins": {
+        "document-skills@cb_teams_marketplace": true,
+        "finance-data@cb_teams_marketplace": true,
+        "agent-browser@codebuddy-plugins-official": true,
+        "playwright-cli@codebuddy-plugins-official": true,
+        "skills-sec-audit@codebuddy-plugins-official": true,
+        "find-skills@codebuddy-plugins-official": true,
+        "weixinpay@workbuddy-builtin": true,
+        "tencent-docs-plugin@workbuddy-builtin": true,
+        "tencent-pptx@workbuddy-builtin": true
+    },
+    "claw": {
+        "channels": {
+            "wechatmp": {
+                "enabled": true,
+                "connectionMode": "webhook",
+                "registration": {
+                    "webhookUrl": "",
+                    "sessionId": "d3c122d2-ff08-409b-a827-65c51c023894_126a652cccd136082ee4a018280933aa03b163207b041dce45c61832f11f3dff_a5763c5c63e9c4d29ba9d57373cccf78ffcbb08e8295c220e337ef2f2c4dae03"
+                }
+            }
+        },
+        "users": {},
+        "legacyOwnerUid": "d3c122d2-ff08-409b-a827-65c51c023894"
+    },
+    "sandbox": {
+        "extraAllowWrite": [
+            "~/.tencent-cloudq",
+            "~/.andonq",
+            "~/.xiaoe-cloud",
+            "~/.config/wecom/",
+            "~/.lark-cli",
+            "~/.lark-channel/",
+            "~/.dws",
+            "/tmp/dws-cache",
+            "~/.tmeet",
+            "~/Library/Application Support/tmeet"
+        ]
+    }
+}

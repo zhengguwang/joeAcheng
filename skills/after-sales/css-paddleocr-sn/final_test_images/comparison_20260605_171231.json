@@ -1,0 +1,492 @@
+[
+  {
+    "idx": 1,
+    "order_id": "AZ2026060121052393",
+    "baidu_ocr": "251090002626102104010000026",
+    "paddle_sn": "251090002626102104010000026",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 133.86,
+    "all_texts": "4AMHAEEFEE | - | H. | ! | XEA"
+  },
+  {
+    "idx": 2,
+    "order_id": "AZ2026053120968484",
+    "baidu_ocr": "266036000918000000102110123",
+    "paddle_sn": "266036000918000000102110123",
+    "confidence": 0.9997,
+    "match": true,
+    "time": 106.6,
+    "all_texts": "LANUTFTAOEBRUPAAN | ,6. | . |  | t"
+  },
+  {
+    "idx": 3,
+    "order_id": "AZ2026060121048754",
+    "baidu_ocr": "269050000053000000102110116",
+    "paddle_sn": "269050000053000000102110116",
+    "confidence": 0.9998,
+    "match": true,
+    "time": 110.17,
+    "all_texts": " |  | $ | ,E. | E."
+  },
+  {
+    "idx": 4,
+    "order_id": "AZ2026053020946212",
+    "baidu_ocr": "266049000195000000101130130",
+    "paddle_sn": "266049000195000000101130130",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 151.45,
+    "all_texts": "#; | E | F | T | "
+  },
+  {
+    "idx": 5,
+    "order_id": "AZ2026060121064357",
+    "baidu_ocr": "267034004008102104010000025",
+    "paddle_sn": "267034004008102104010000025",
+    "confidence": 0.9988,
+    "match": true,
+    "time": 118.69,
+    "all_texts": "T:113.37660739090765,22.566752058710225 | whL#at | :2026-06-0119:30:50 | 4 | I:I"
+  },
+  {
+    "idx": 6,
+    "order_id": "AZ2026060121043548",
+    "baidu_ocr": "264015007293000000110170043",
+    "paddle_sn": "264015007293000000110170043",
+    "confidence": 0.9997,
+    "match": true,
+    "time": 189.97,
+    "all_texts": "B2026-01-26 | E 01 | CXW-365-L30 | CXW-365-L30 | 264015007293000000110170043"
+  },
+  {
+    "idx": 7,
+    "order_id": "AZ2026053020928823",
+    "baidu_ocr": "267046000950000000102110152",
+    "paddle_sn": "267046000950000000102110152",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 198.94,
+    "all_texts": "X3(. | R |  | -,UEH. | ,Em."
+  },
+  {
+    "idx": 8,
+    "order_id": "AZ2026052820820470",
+    "baidu_ocr": "260025000203000000112110091",
+    "paddle_sn": "260025000203000000112110091",
+    "confidence": 0.9995,
+    "match": true,
+    "time": 501.23,
+    "all_texts": "G400-830-8383 | Vanwardifil | m | JZY-C7L50 |  "
+  },
+  {
+    "idx": 9,
+    "order_id": "AZ2026053020942142",
+    "baidu_ocr": "264044001343000000110160023",
+    "paddle_sn": "264044001343000000110160023",
+    "confidence": 0.9911,
+    "match": true,
+    "time": 519.67,
+    "all_texts": "7 | BE | N | N | "
+  },
+  {
+    "idx": 10,
+    "order_id": "AZ2026060121060145",
+    "baidu_ocr": "268049001003000000101130093",
+    "paddle_sn": "268049001003000000101130093",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 96.26,
+    "all_texts": "2026-04-18 |  01 | B | Q24-12Q212T | JSQ24-12Q2"
+  },
+  {
+    "idx": 11,
+    "order_id": "AZ2026060121028227",
+    "baidu_ocr": "24508900043310112100381065",
+    "paddle_sn": "24508900043310112100381065",
+    "confidence": 0.9959,
+    "match": true,
+    "time": 89.69,
+    "all_texts": "MUIE:TTAMHPR | B | 01 | :2024-08-05 | JS030-16N1812T"
+  },
+  {
+    "idx": 12,
+    "order_id": "AZ2026052920869605",
+    "baidu_ocr": "264042005328000000110160025",
+    "paddle_sn": "264042005328000000110160025",
+    "confidence": 0.9771,
+    "match": true,
+    "time": 287.73,
+    "all_texts": "EELST | 220V- 50Hz | $ | S(N | EI"
+  },
+  {
+    "idx": 13,
+    "order_id": "AZ2026053120970988",
+    "baidu_ocr": "253123061850000000102110123",
+    "paddle_sn": "253123061850000000102110123",
+    "confidence": 0.9993,
+    "match": true,
+    "time": 217.62,
+    "all_texts": "VAAA | SPAL | 505R48 | TE | UT"
+  },
+  {
+    "idx": 14,
+    "order_id": "AZ2026053120977679",
+    "baidu_ocr": "251100011718000101130010X01",
+    "paddle_sn": "251100011718000101130010",
+    "confidence": 0.9986,
+    "match": false,
+    "time": 647.35,
+    "all_texts": " | *MKAER | TTIRA: | (EEB | BSPAK:"
+  },
+  {
+    "idx": 15,
+    "order_id": "AZ2026052920858100",
+    "baidu_ocr": "260046001835000000112110120",
+    "paddle_sn": "260046001835000000112110120",
+    "confidence": 0.9915,
+    "match": true,
+    "time": 87.89,
+    "all_texts": "E01 | 2026-04-13 | CCC | GB 16410-2020 | JZT-B9L60("
+  },
+  {
+    "idx": 16,
+    "order_id": "AZ2026060121032301",
+    "baidu_ocr": "264039001898000101130044A09",
+    "paddle_sn": "264039001898000101130044",
+    "confidence": 0.9992,
+    "match": false,
+    "time": 77.47,
+    "all_texts": "F |  | 5 | # | "
+  },
+  {
+    "idx": 17,
+    "order_id": "AZ2026060121045282",
+    "baidu_ocr": "252045001470101103150100039",
+    "paddle_sn": "252045001470101103150100039",
+    "confidence": 0.9999,
+    "match": true,
+    "time": 73.83,
+    "all_texts": "MM | 2000Pa | iE | (0.02~1.0) MPa | E"
+  },
+  {
+    "idx": 18,
+    "order_id": "AZ2026060121048131",
+    "baidu_ocr": "CXW-310-L08SE266026000027110108010200059",
+    "paddle_sn": "266026000027110108010200059",
+    "confidence": 0.9984,
+    "match": false,
+    "time": 82.25,
+    "all_texts": "anwardO | BE591A1 400-830-8383 | 3  |  | B9"
+  },
+  {
+    "idx": 19,
+    "order_id": "AZ2026060121045234",
+    "baidu_ocr": "269030001286000000101130093",
+    "paddle_sn": "269030001286000000101130093",
+    "confidence": 0.9998,
+    "match": true,
+    "time": 171.41,
+    "all_texts": " | T |  | # | "
+  },
+  {
+    "idx": 20,
+    "order_id": "AZ2026053120976366",
+    "baidu_ocr": "264010000160000000110160028",
+    "paddle_sn": "264010000160000000110160028",
+    "confidence": 0.9998,
+    "match": true,
+    "time": 85.11,
+    "all_texts": "L | EM/ | N | HHE | 220V~ 50Hz"
+  },
+  {
+    "idx": 21,
+    "order_id": "AZ2026052920871366",
+    "baidu_ocr": "269038001219000000110160027",
+    "paddle_sn": "269038001219000000110160027",
+    "confidence": 0.982,
+    "match": true,
+    "time": 86.3,
+    "all_texts": "L ¥ | N  | N | SI | ER"
+  },
+  {
+    "idx": 22,
+    "order_id": "AZ2026060121045353",
+    "baidu_ocr": "269032006012101103170100177",
+    "paddle_sn": "269032006012101103170100177",
+    "confidence": 0.9995,
+    "match": true,
+    "time": 83.69,
+    "all_texts": "BJMATK; |  | M□ |  | "
+  },
+  {
+    "idx": 23,
+    "order_id": "AZ2026053120996116",
+    "baidu_ocr": "263032000053101103230100194",
+    "paddle_sn": "263032000053101103230100194",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 83.18,
+    "all_texts": "4 |  | AHETK; | mm5#,59 | "
+  },
+  {
+    "idx": 24,
+    "order_id": "AZ2026060121049821",
+    "baidu_ocr": "264025002128000000110160026",
+    "paddle_sn": "264025002128000000110160026",
+    "confidence": 0.9998,
+    "match": true,
+    "time": 88.65,
+    "all_texts": "N | tI | TER TEE | 220V- | 50HZ"
+  },
+  {
+    "idx": 25,
+    "order_id": "AZ2026052920893313",
+    "baidu_ocr": "267030001920000000102110182",
+    "paddle_sn": "267030001920000000102110182",
+    "confidence": 0.9998,
+    "match": true,
+    "time": 73.0,
+    "all_texts": "PAA*KF*RP.DERRS. | WARZNKAISARRTANRANE. | OMARBE! PBBMRARBEREOMEMBTEHOE | tENE.EXGR | CRB. RUAPE"
+  },
+  {
+    "idx": 26,
+    "order_id": "AZ2026053121008509",
+    "baidu_ocr": "268032003686101104150100009",
+    "paddle_sn": "268032003686101104150100009",
+    "confidence": 0.9992,
+    "match": true,
+    "time": 93.8,
+    "all_texts": "RMAAKTEMAK | A | 8 | JSG24-12NP40 | 4"
+  },
+  {
+    "idx": 27,
+    "order_id": "AZ2026060121038830",
+    "baidu_ocr": "265054000286000000110170034",
+    "paddle_sn": "265054000286000000110170034",
+    "confidence": 0.9758,
+    "match": true,
+    "time": 99.47,
+    "all_texts": "MMES | CHINA | ENER |  | L"
+  },
+  {
+    "idx": 28,
+    "order_id": "AZ2026060121047441",
+    "baidu_ocr": "254026000605101130067",
+    "paddle_sn": "254026000605101130067",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 83.54,
+    "all_texts": "3! | to | JSQ30-16YL33 | 5 | (12T)"
+  },
+  {
+    "idx": 29,
+    "order_id": "AZ2026053020926716",
+    "baidu_ocr": "269030000379000000110170034",
+    "paddle_sn": "269030000379000000110170034",
+    "confidence": 0.9832,
+    "match": true,
+    "time": 82.46,
+    "all_texts": "FFnAPP 2026-06-01 10:09:4 | 5TD | MORE | LA | CHINA"
+  },
+  {
+    "idx": 30,
+    "order_id": "AZ2026053020949006",
+    "baidu_ocr": "269049010020000101130010X01",
+    "paddle_sn": "269049010020000101130010",
+    "confidence": 0.9997,
+    "match": false,
+    "time": 72.36,
+    "all_texts": "BARHATAI: | .#, 5 | B0tA3#55BBRR. | A1 | KANRRNEGNROCUT. ETEA"
+  },
+  {
+    "idx": 31,
+    "order_id": "AZ2026053020941654",
+    "baidu_ocr": "262030003011000101130103A01",
+    "paddle_sn": "262030003011000101130103",
+    "confidence": 0.9957,
+    "match": false,
+    "time": 78.54,
+    "all_texts": "FRA; |  | 7k |  | OTas"
+  },
+  {
+    "idx": 32,
+    "order_id": "AZ2026060121053457",
+    "baidu_ocr": "251111000095101103310100013",
+    "paddle_sn": "251111000095101103310100013202",
+    "confidence": 0.9787,
+    "match": false,
+    "time": 74.09,
+    "all_texts": "Rnt | 50Hz | I | 40W | "
+  },
+  {
+    "idx": 33,
+    "order_id": "AZ2026053020921107",
+    "baidu_ocr": "263041001189000000102110149",
+    "paddle_sn": "263041001189000000102110149",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 74.21,
+    "all_texts": "UT |  |  | PPR | $"
+  },
+  {
+    "idx": 34,
+    "order_id": "AZ2026060121049808",
+    "baidu_ocr": "2411000624129100101010010",
+    "paddle_sn": "2411000624129100101010010",
+    "confidence": 0.9997,
+    "match": true,
+    "time": 73.83,
+    "all_texts": "HA. FA(SRER | R5--5330357)(2001)E01 | SPPO:TAERFSTNSSRAS | B:OBUtEOES(SN | 0"
+  },
+  {
+    "idx": 35,
+    "order_id": "AZ2026053020933475",
+    "baidu_ocr": "254071660049000101130044A09",
+    "paddle_sn": "254071660049000101130044",
+    "confidence": 0.9994,
+    "match": false,
+    "time": 81.74,
+    "all_texts": " | * | FJIA; |  | "
+  },
+  {
+    "idx": 36,
+    "order_id": "AZ2026052920869144",
+    "baidu_ocr": "269014000198000000110160028",
+    "paddle_sn": "269014000198000000110160028",
+    "confidence": 0.9829,
+    "match": true,
+    "time": 76.91,
+    "all_texts": "mOSE | SRINA | DE | BE | MME"
+  },
+  {
+    "idx": 37,
+    "order_id": "AZ2026060121034984",
+    "baidu_ocr": "265019005994000110170008D01",
+    "paddle_sn": "265019005994000110170008",
+    "confidence": 0.9988,
+    "match": false,
+    "time": 82.87,
+    "all_texts": " | 6-01 09:55:44 |  | SI | AIT"
+  },
+  {
+    "idx": 38,
+    "order_id": "AZ2026053020950073",
+    "baidu_ocr": "255044004180000101130044A05",
+    "paddle_sn": "255044004180000101130044",
+    "confidence": 0.9987,
+    "match": false,
+    "time": 85.52,
+    "all_texts": ".BPEAFBNROORRH |  | 1EMA22OVBMERMEMES | IEeRBNS | RMEMSARORBNORT"
+  },
+  {
+    "idx": 40,
+    "order_id": "AZ2026060121051156",
+    "baidu_ocr": "245103000161106100108110003",
+    "paddle_sn": "245103000161106100108110003",
+    "confidence": 0.9996,
+    "match": true,
+    "time": 80.35,
+    "all_texts": "A |  | LL1PBD24-R24B1P1us | 245103000161106100108110003 | J7F1APP 2026-06-01 16:"
+  },
+  {
+    "idx": 41,
+    "order_id": "AZ2026060121060624",
+    "baidu_ocr": "261034009769102105010000028",
+    "paddle_sn": "261034009769102105010000028",
+    "confidence": 0.9993,
+    "match": true,
+    "time": 124.83,
+    "all_texts": "FR | fzketbmazkH | E50-F1 | AEMAE | AF"
+  },
+  {
+    "idx": 42,
+    "order_id": "AZ2026053120955792",
+    "baidu_ocr": "264043003059000000110160025",
+    "paddle_sn": "264043003059000000110160025",
+    "confidence": 0.9691,
+    "match": true,
+    "time": 235.72,
+    "all_texts": "0EB | DE | LES | E | 220V-50Hz"
+  },
+  {
+    "idx": 43,
+    "order_id": "AZ2026060121051046",
+    "baidu_ocr": "264045000444102105010000028",
+    "paddle_sn": "264045000444102105010000028",
+    "confidence": 0.9991,
+    "match": true,
+    "time": 194.14,
+    "all_texts": "UTRIETOEBMPHARSC | MK, B. |  | PPR | BRk"
+  },
+  {
+    "idx": 44,
+    "order_id": "AZ2026060121048450",
+    "baidu_ocr": "269011004707102105010000035",
+    "paddle_sn": "269011004707102105010000035",
+    "confidence": 0.9951,
+    "match": true,
+    "time": 182.29,
+    "all_texts": "E | VanwardTifil | 400-830-8383 | LABEL | RSAU"
+  },
+  {
+    "idx": 45,
+    "order_id": "AZ2026053020916333",
+    "baidu_ocr": "266053000702000000101130177",
+    "paddle_sn": "266053000702000000101130177",
+    "confidence": 0.9995,
+    "match": true,
+    "time": 95.49,
+    "all_texts": "F | AF | m8498 |  | S"
+  },
+  {
+    "idx": 46,
+    "order_id": "AZ2026060121043250",
+    "baidu_ocr": "267038020860000000102110123",
+    "paddle_sn": "267038020860000000102110123",
+    "confidence": 0.9986,
+    "match": true,
+    "time": 272.53,
+    "all_texts": "* daa | E40-A2-22 | CCC | 8780 404 | BET2200W"
+  },
+  {
+    "idx": 47,
+    "order_id": "AZ2026053020943187",
+    "baidu_ocr": "267050000482101103230100162",
+    "paddle_sn": "267050000482101103230100162",
+    "confidence": 0.999,
+    "match": true,
+    "time": 190.34,
+    "all_texts": "SEREAK | : |  | MMW: | JSQ30-ME5T16"
+  },
+  {
+    "idx": 48,
+    "order_id": "AZ2026060121050494",
+    "baidu_ocr": "269048000160102105010000028",
+    "paddle_sn": "269048000160102105010000028",
+    "confidence": 0.9993,
+    "match": true,
+    "time": 274.36,
+    "all_texts": " | , | 4 | PPR | "
+  },
+  {
+    "idx": 49,
+    "order_id": "AZ2026053120991689",
+    "baidu_ocr": "264042009580000000112110153",
+    "paddle_sn": "264042009580000000112110153",
+    "confidence": 0.9997,
+    "match": true,
+    "time": 241.5,
+    "all_texts": "400-830-8383 | HO | JZT-01-B9S |  | 2000Pa"
+  },
+  {
+    "idx": 50,
+    "order_id": "AZ2026053120983946",
+    "baidu_ocr": "267011000498101103150100039",
+    "paddle_sn": "267011000498101015010009",
+    "confidence": 0.6815,
+    "match": false,
+    "time": 116.07,
+    "all_texts": "TIAPP 2026-06-01 10: | H | 267011000498101015010009 | 400-830-8383 | F+25KRf 12kg/min"
+  }
+]

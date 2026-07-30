@@ -1,0 +1,7 @@
+{
+  "enabled": ["lexiang", "tencent-docs", "tapd", "github", "fbs-connector"],
+  "headerOverrides": {},
+  "envOverrides": {},
+  "disabledToolsOverrides": {},
+  "mcpSecurityMigrated": true
+}

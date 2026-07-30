@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "codebase-memory-mcp": {
+      "command": "D:\\codebase-memory-mcp\\codebase-memory-mcp.exe",
+      "args": [],
+      "disabled": false
+    },
+    "graphify-code-graph": {
+      "command": "C:\\Users\\209548\\WorkBuddy\\2026-07-17-10-33-48\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "graphify.serve",
+        "C:\\Users\\209548\\WorkBuddy\\2026-07-17-10-33-48\\graphify-out\\merged\\graph.json"
+      ],
+      "disabled": false
+    },
+    "likec4": {
+      "command": "C:\\Users\\209548\\.workbuddy\\binaries\\node\\versions\\22.22.2\\likec4.cmd",
+      "args": [
+        "mcp",
+        "C:\\Users\\209548\\WorkBuddy\\2026-07-23-10-39-38\\likec4\\css-settlement"
+      ],
+      "disabled": false
+    }
+  }
+}

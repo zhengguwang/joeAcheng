@@ -1,0 +1,11 @@
+{
+  "name": "obsidian",
+  "slug": "obsidian",
+  "version": "1.0.0",
+  "installedAt": 1779410696494,
+  "source": "marketplace",
+  "iconSource": "obsidian",
+  "preinstalledTemplate": true,
+  "skillId": "skill_2053082563940843521",
+  "skillName": "obsidian"
+}
