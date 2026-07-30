@@ -34,13 +34,14 @@ REM 3) 全量提交（含聊天记录）
 git -C %USERPROFILE%\.workbuddy add -A
 git -C %USERPROFILE%\.workbuddy commit -m "full sync"
 
-REM 4) 用 PAT 推送（令牌当密码，推完还原地址）
-git -C %USERPROFILE%\.workbuddy remote set-url origin https://<PAT>@github.com/zhengguwang/joeAcheng.git
+REM 4) 用 PAT 推送（令牌在弹窗输入，不落盘、不进 .git/config）
 git -C %USERPROFILE%\.workbuddy push -u origin master
-git -C %USERPROFILE%\.workbuddy remote set-url origin https://github.com/zhengguwang/joeAcheng.git
+REM 推送时弹窗：用户名填 GitHub 邮箱，密码处填 PAT（交互式凭证，推荐）
+REM 注意：不要用 remote set-url 把令牌写进远程地址（旧写法，已弃用）
 ```
 
 **PAT 生成**：GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → 勾 `repo` → Generate。令牌只显示一次，存好。
+**认证**：GitHub 已停用账号密码做 git 操作，HTTPS 推送必须用 PAT 代替密码；令牌经 git 凭据管理器进入 Windows 凭据管理器，不写进任何文件。
 
 ---
 
