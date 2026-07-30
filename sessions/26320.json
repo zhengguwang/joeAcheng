@@ -1,0 +1,16 @@
+{
+  "pid": 26320,
+  "lastHeartbeat": 1784713088412,
+  "sessionId": "interactive-26320",
+  "cwd": "C:\\Users\\209548\\AppData\\Local\\Temp\\workbuddy-host-cli\\__workbuddy_cli_host__-1-f0f68378",
+  "startedAt": 1784709727193,
+  "kind": "interactive",
+  "url": "http://127.0.0.1:62321",
+  "endpoint": "http://127.0.0.1:62321",
+  "mode": "local",
+  "version": "2.106.4",
+  "os": "win32",
+  "arch": "x64",
+  "hostname": "VN10611",
+  "updatedAt": 1784713088413
+}

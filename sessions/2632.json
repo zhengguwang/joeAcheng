@@ -1,0 +1,16 @@
+{
+  "pid": 2632,
+  "lastHeartbeat": 1783475991446,
+  "sessionId": "328f6155-29c6-4c42-bb39-83bcfa112258",
+  "cwd": "C:\\Users\\209548\\WorkBuddy\\2026-07-03-13-53-35\\pytorch-ab-test",
+  "startedAt": 1783475840770,
+  "kind": "interactive",
+  "url": "http://127.0.0.1:64217",
+  "endpoint": "http://127.0.0.1:64217",
+  "mode": "local",
+  "version": "2.106.4",
+  "os": "win32",
+  "arch": "x64",
+  "hostname": "VN10611",
+  "updatedAt": 1783475991448
+}

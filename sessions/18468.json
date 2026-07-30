@@ -1,0 +1,16 @@
+{
+  "pid": 18468,
+  "lastHeartbeat": 1781764678776,
+  "sessionId": "84c51127-98fe-4cec-a782-64a3eb761403",
+  "cwd": "C:\\Users\\209548\\WorkBuddy\\automation-2026-06-17-11-27-29",
+  "startedAt": 1781763538323,
+  "kind": "interactive",
+  "url": "http://127.0.0.1:50962",
+  "endpoint": "http://127.0.0.1:50962",
+  "mode": "local",
+  "version": "2.103.3",
+  "os": "win32",
+  "arch": "x64",
+  "hostname": "VN10611",
+  "updatedAt": 1781764678778
+}

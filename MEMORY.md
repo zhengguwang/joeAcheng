@@ -680,3 +680,4 @@ Start-Process -FilePath $chrome -ArgumentList $args
 | 2026-07-02 | **反思补充**：Plan 模式绕过的根因分析和修复 |
 | 2026-06-22 | **Token 压缩规则**：COMPRESS-001 生效 |
 | 2026-06-17 | **行为协议 v2**：WAL/压缩恢复/VBR/不屈不挠/统一搜索/错误捕获/重复模式检测 |
+| 2026-07-30 | **WorkBuddy 多电脑同步**：`~/.workbuddy` 作为私有 git 仓库（分支 master）跨 Windows 同步，远程 `github.com/zhengguwang/joeAcheng`。白名单见 `.gitignore`；`workbuddy.db`/`sessions` 须完全关闭 WB 后由 `sync-workbuddy.bat` 补推；铁律：同一时间只跑一台防 SQLite 并发损坏；PAT 推送后还原干净 remote、令牌不落盘；`credentials/` 不入库。 |
