@@ -30,6 +30,8 @@
 !/workbuddy.db-wal
 !/workbuddy.db-shm
 !/sessions/**
+!/sync-workbuddy.bat
+!/WORKBUDDY_SYNC_GUIDE.md
 
 # 5) 重新忽略：本地大体积 / 运行时数据（不纳入同步）
 # 故障知识库 1.9GB 数据存储（非代码，可本机重建/单独同步）
