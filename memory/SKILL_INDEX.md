@@ -31,4 +31,8 @@
 ## 知识管理 Skills
 | feynman-self-test | ~/.workbuddy/skills/feynman-self-test/SKILL.md | ACTIVE | 2026-07-27 | 费曼自测, 费曼法, 自测, 讲给我听, 检验理解, 模拟面试, 对抗提问, 10岁小孩测试, 讲不清就追问 |
 ---
-*自动生成于 2026-07-02 | 手动更新于 2026-07-22（新增 css-db-connect、更新 skills-router 路由表、更新 css-database-schema 前置依赖）*
+## WorkBuddy 自身 Skills
+| workbuddy-sync | ~/.workbuddy/skills/workbuddy-sync/SKILL.md | ACTIVE | 2026-07-30 | 同步 workbuddy, 多电脑共用, 跨设备同步 workbuddy 配置, 备份 workbuddy 配置 |
+
+---
+*自动生成于 2026-07-02 | 手动更新于 2026-07-30（新增 workbuddy-sync 至路由索引与 skills-router 领域路由表）*

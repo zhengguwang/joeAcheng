@@ -100,6 +100,7 @@ last_verified: "2026-07-16"
 | 文档解析/PDF提取/发票识别/MinerU文档引擎 | 通用技能 | `mineru` |
 | 文件转Markdown/PDF转Markdown/内容提取 | 通用技能 | `markitdown` |
 | 数据库查询/SQL查询/查数据库/dospaas查询/售后数据库/执行SQL | 通用技能 | `css-db-connect` |
+| 同步 workbuddy/多电脑共用/跨设备同步 workbuddy 配置/备份 workbuddy | 通用技能 | `workbuddy-sync` |
 
 ---
 
